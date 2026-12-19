@@ -14,3 +14,5 @@
 - [085–096 · Physics / Webaudio / Css3D](volume-08.md)
 - [097–108 · Css3D / Webgpu](volume-09.md)
 - [109–115 · Webgpu](volume-10.md)
+
+[Archived Canvas and WebGL recordings](canvas.md)

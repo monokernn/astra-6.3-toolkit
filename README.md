@@ -1,37 +1,78 @@
-![Astra 6.3 Toolkit — Creative coding by monokern](media/cover.svg)
+![Astra 6.3 Toolkit](media/hero.png)
 
-<p align="center"><b><a href="gallery/">115 LIVE EXAMPLES</a>　 /　 <a href="prompt-library/">192 PROMPTS</a>　 /　 <a href="skills/">40 SKILLS</a>　 /　 <a href="starter-kits/">10 STARTERS</a></b></p>
+<p align="center"><a href="https://x.com/monokern"><img src="media/twitter.svg" alt="𝕏   @monokern" height="34"></a>　<a href="https://substack.com/@monokern"><img src="media/substack.svg" alt="Substack ↗" height="34"></a>　<a href="LICENSE"><img src="media/license.svg" alt="MIT License" height="34"></a></p>
 
-Pick an effect. Watch it run. Take the source and give **GPT-6.3 Astra in Codex** a concrete change to make.
+<p align="center"><b>40 Codex skills · 192 build and review prompts · 20 workflows</b><br>Independent toolkit by @monokern for working with GPT-6.3 Astra.</p>
 
-[Start in 60 seconds](QUICKSTART.md)　·　[Two documented Astra builds](astra-playbook/)　·　[Browse 16 studios](#studios)　·　[Field notes](docs/)
+<p align="center"><a href="QUICKSTART.md">Quickstart</a>　 /　 <a href="skills/">Skills</a>　 /　 <a href="prompt-library/">Prompts</a>　 /　 <a href="#games-made-with-astra">Games</a>　 /　 <a href="tricks/">52 tips</a>　 /　 <a href="mcp-servers/">MCP</a></p>
 
-## In motion
+## Find a skill
 
-| Scene studies | Motion studies |
-|:---|:---|
-| [![Solar tide](media/shaders_ocean.gif)](https://threejs.org/examples/#webgl_shaders_ocean)<br>**01　Solar tide** · [Play](https://threejs.org/examples/#webgl_shaders_ocean) · [Source](https://github.com/mrdoob/three.js/blob/dev/examples/webgl_shaders_ocean.html)<br>Drive the sun angle with a time slider. | [![Event horizon](media/event-horizon.gif)](starter-kits/event-horizon.html)<br>**02　Event horizon** · [Open HTML](starter-kits/event-horizon.html)<br>Unfold the orbit into a title reveal. |
-| [![Molten core](media/shader_lava.gif)](https://threejs.org/examples/#webgl_shader_lava)<br>**03　Molten core** · [Play](https://threejs.org/examples/#webgl_shader_lava) · [Source](https://github.com/mrdoob/three.js/blob/dev/examples/webgl_shader_lava.html)<br>Sync the surface flow to a kick drum. | [![Tidal grid](media/instancing_dynamic.gif)](https://threejs.org/examples/#webgl_instancing_dynamic)<br>**04　Tidal grid** · [Play](https://threejs.org/examples/#webgl_instancing_dynamic) · [Source](https://github.com/mrdoob/three.js/blob/dev/examples/webgl_instancing_dynamic.html)<br>Send ripples outward from pointer hits. |
-| [![Silk](media/silk.gif)](starter-kits/silk.html)<br>**05　Silk** · [Open HTML](starter-kits/silk.html)<br>Map vocal intensity to ribbon spread. | [![Liquid ruby](media/marchingcubes.gif)](https://threejs.org/examples/#webgl_marchingcubes)<br>**06　Liquid ruby** · [Play](https://threejs.org/examples/#webgl_marchingcubes) · [Source](https://github.com/mrdoob/three.js/blob/dev/examples/webgl_marchingcubes.html)<br>Make the blobs follow a magnetic cursor. |
-| [![Warp](media/warp.gif)](starter-kits/warp.html)<br>**07　Warp** · [Open HTML](starter-kits/warp.html)<br>Ease into a star tunnel on scroll. | [![Spectral line](media/lines_colors.gif)](https://threejs.org/examples/#webgl_lines_colors)<br>**08　Spectral line** · [Play](https://threejs.org/examples/#webgl_lines_colors) · [Source](https://github.com/mrdoob/three.js/blob/dev/examples/webgl_lines_colors.html)<br>Reveal a curve one vertex at a time. |
-| [![Ridgelines](media/terrain.gif)](starter-kits/terrain.html)<br>**09　Ridgelines** · [Open HTML](starter-kits/terrain.html)<br>Drive the contours from a height map. | [![Wire garden](media/buffergeometry_lines_indexed.gif)](https://threejs.org/examples/#webgl_buffergeometry_lines_indexed)<br>**10　Wire garden** · [Play](https://threejs.org/examples/#webgl_buffergeometry_lines_indexed) · [Source](https://github.com/mrdoob/three.js/blob/dev/examples/webgl_buffergeometry_lines_indexed.html)<br>Grow the branches with a depth slider. |
+Search by task, then use the exact skill name to read its instructions. Runs offline with Python 3.
 
-[**Browse the full visual index →**](gallery/)　·　[Recording credits](media/)
+![Terminal walkthrough showing real toolkit.py output](media/search.gif)
 
-The GIFs are screen captures of Three.js demos and the included Canvas studies. The ideas below each clip are remix suggestions. Only the [Astra case studies](astra-playbook/) make model attribution claims.
+```sh
+git clone https://github.com/monokernn/astra-6.3-toolkit.git
+cd astra-6.3-toolkit
+python toolkit.py camera
+python toolkit.py camera-path
+```
+
+[Install a skill in Codex](skills/) · [Browse all 40](skills/) · [Read the CLI](toolkit.py)
+
+| I want to… | Skill | What to check |
+|---|---|---|
+| Replay a physics bug | [physics-replay](skills/physics-replay/) | First divergent tick |
+| Test a website without a mouse | [focus-audit](skills/focus-audit/) | Focus after closing a dialog |
+| Debug an agent offline | [tool-fixture](skills/tool-fixture/) | No external calls on retry |
+| Check a data story | [chart-audit](skills/chart-audit/) | Recalculate three plotted values |
+| Cut a trailer to music | [beat-cuts](skills/beat-cuts/) | Frame drift at the final beat |
+| Recover a camera move | [camera-path](skills/camera-path/) | Parallax against distant landmarks |
+
+## Games made with Astra
+
+Each preview opens the creator’s original post describing their use of GPT-6.3 Astra.
+
+| Racing & sports | Flight & rhythm |
+|---|---|
+| [![Coastline GT](https://raw.githubusercontent.com/VibeClip/awesome-gpt-6-3-astra/main/assets/previews/2131548839593324577.webp)](https://x.com/cfenghub/status/2131548839593324577)<br>**Coastline GT** · [@cfenghub](https://x.com/cfenghub/status/2131548839593324577) | [![Dragon flight](https://raw.githubusercontent.com/VibeClip/awesome-gpt-6-3-astra/main/assets/previews/2131504327927955821.webp)](https://x.com/Buildwahab/status/2131504327927955821)<br>**Dragon flight** · [@Buildwahab](https://x.com/Buildwahab/status/2131504327927955821) |
+| [![Sunbreak Skate](https://raw.githubusercontent.com/VibeClip/awesome-gpt-6-3-astra/main/assets/previews/2131490628240625900.webp)](https://x.com/meow2149/status/2131490628240625900)<br>**Sunbreak Skate** · [@meow2149](https://x.com/meow2149/status/2131490628240625900) · [Play](https://sunbreak-skate-bay.toastydish.chatgpt.site/) | [![Mochi Matsuri](https://raw.githubusercontent.com/VibeClip/awesome-gpt-6-3-astra/main/assets/previews/2131558789879136442.webp)](https://x.com/_nilni/status/2131558789879136442)<br>**Mochi Matsuri** · [@_nilni](https://x.com/_nilni/status/2131558789879136442) · [Play](https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game?play=1&mode=fullscreen) |
+
+**More playable builds**　[Afterlight · explore an abandoned pool](https://afterlight-piscine-des-ormes.openai.chatgpt.site/) · [Build notes](https://developers.openai.com/blog/building-afterlight-with-astra)　 /　 [Astra Rally · drive a stage](https://astra-rally.netlify.app/) · [Tim Potter’s write-up](https://timpotter.dev/blog/astra-rally/)
 
 ## Try a remix
 
-Open [Silk](starter-kits/silk.html) locally, then paste this into Codex.
+**Game design**　[12 game prompts](prompt-library/games.md) · [Physics replay](skills/physics-replay/) · [Level generation](skills/level-seed/)
 
 ```text
-Turn starter-kits/silk.html into a four-second title sequence.
-Keep the pink ribbons. Split them around the word SIGNAL at 1.2s,
-hold it for 1s, then close the gap. Drive everything from draw(t).
-Save a separate HTML file and compare the wrap at 24 fps.
+Build a one-button rhythm game in a single HTML file. Generate a drum
+beat with Web Audio. Schedule the notes on the audio clock and score
+each tap in milliseconds. Show early and late hits in different colors.
+Add a calibration round and test what happens after switching tabs.
 ```
 
+**Agent testing**　[12 agent prompts](prompt-library/agents.md) · [Tool fixtures](skills/tool-fixture/)
+
+```text
+Reproduce a failed agent run offline. Replace the tool with three
+fixtures — success, timeout and malformed JSON. Trace each retry.
+Fail the test if a write is repeated or a live request escapes.
+```
+
+## Film, music and simulation
+
+| Motion & interaction | Sound & science |
+|---|---|
+| [![Pixel film · 624 frames](https://raw.githubusercontent.com/VibeClip/awesome-gpt-6-3-astra/main/assets/previews/2131615128097309179.webp)](https://x.com/golovko_art/status/2131615128097309179)<br>**Pixel film · 624 frames** · [@golovko_art](https://x.com/golovko_art/status/2131615128097309179) | [![Glass piano · Blender](https://raw.githubusercontent.com/VibeClip/awesome-gpt-6-3-astra/main/assets/previews/2131573789582631280.webp)](https://x.com/MrTacticalX/status/2131573789582631280)<br>**Glass piano · Blender** · [@MrTacticalX](https://x.com/MrTacticalX/status/2131573789582631280) |
+| [![Chongqing in a twistable cube](https://raw.githubusercontent.com/VibeClip/awesome-gpt-6-3-astra/main/assets/previews/2131479165413245259.webp)](https://x.com/mylifcc/status/2131479165413245259)<br>**Chongqing in a twistable cube** · [@mylifcc](https://x.com/mylifcc/status/2131479165413245259) | [![Inside an immune cell](https://raw.githubusercontent.com/VibeClip/awesome-gpt-6-3-astra/main/assets/previews/2131562578136662109.webp)](https://x.com/UniverseIce/status/2131562578136662109)<br>**Inside an immune cell** · [@UniverseIce](https://x.com/UniverseIce/status/2131562578136662109) |
+
+[Animation previews via VibeClip](https://github.com/VibeClip/awesome-gpt-6-3-astra) · [Credits and licensing](media/)
+
+The prompts here are original exercises. The showcase below pairs independent tools with practice briefs. Model attribution comes from the creators linked above.
+
 ## Studios
+
 
 Each studio pairs six open-source projects with an original build brief and a follow-up test.
 
@@ -53,6 +94,8 @@ Each studio pairs six open-source projects with an original build brief and a fo
 | 14 | [Developer Tools](showcase/developer-tools/) | Ship a small utility | [Prompts](prompt-library/developer-tools.md) |
 | 15 | [Experimental](showcase/experimental/) | Prototype an interaction | [Prompts](prompt-library/experimental.md) |
 | 16 | [Content Creation](showcase/content-creation/) | Package a social visual | [Prompts](prompt-library/content-creation.md) |
+
+[10 offline starters](starter-kits/) · [115 Three.js references](gallery/)
 
 ## Production shelf
 
