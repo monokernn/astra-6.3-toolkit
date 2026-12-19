@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><title>warp</title>
+<style>body{margin:0;background:#070910;display:grid;place-items:center;height:100vh}canvas{width:min(100vw,177.77vh)}</style>
+<canvas width="1440" height="810"></canvas>
+<script>
+const c=document.querySelector('canvas').getContext('2d')
+function draw(t){
+ c.setTransform(3,0,0,3,720,405)
+ c.fillStyle='#070910'
+ c.fillRect(-240,-135,480,270)
+ c.save()
+ for(let i=1;i<=800;i++){
+ let a=i*2.4, r=6+300*((i*.618+t/6.283)%1)**3
+ c.rotate(a); c.fillStyle=i%4?'#aabaff':'#ffffff'
+ c.fillRect(r,0,r*.105,.25+r*.005); c.rotate(-a)
+}
+ c.restore()
+}
+function frame(ms){draw(ms*Math.PI/2000); requestAnimationFrame(frame)}
+if(!location.search)requestAnimationFrame(frame)
+else draw(0)
+</script>

@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><title>echo</title>
+<style>body{margin:0;background:#070910;display:grid;place-items:center;height:100vh}canvas{width:min(100vw,177.77vh)}</style>
+<canvas width="1440" height="810"></canvas>
+<script>
+const c=document.querySelector('canvas').getContext('2d')
+function draw(t){
+ c.setTransform(3,0,0,3,720,405)
+ c.fillStyle='#070910'
+ c.fillRect(-240,-135,480,270)
+ c.save()
+ for(let i=1;i<42;i++){
+ c.rotate(.08*Math.sin(t));c.strokeStyle='hsl('+(170+i*2)+',80%,60%)'
+ c.strokeRect(-5*i,-5*i,10*i,10*i)
+}
+ c.restore()
+}
+function frame(ms){draw(ms*Math.PI/2000); requestAnimationFrame(frame)}
+if(!location.search)requestAnimationFrame(frame)
+else draw(0)
+</script>
