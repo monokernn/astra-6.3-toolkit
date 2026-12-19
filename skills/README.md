@@ -2,6 +2,8 @@
 
 # 40 standalone skills
 
+For automatic selection, install [Astra Router](../README.md#astra-router). Its offline index includes all 40 skills.
+
 Copy just the required folder into `.agents/skills/` in your project. Reopen Codex and invoke the name, e.g. `$loop-seam` with a clip. These are instructions. Dependencies such as FFmpeg or Blender are separate. [Skills documentation](https://developers.openai.com/codex/skills/).
 
 ```sh

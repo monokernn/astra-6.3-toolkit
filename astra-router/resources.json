@@ -1,0 +1,1295 @@
+{
+  "skills": {
+    "games-prototype": {
+      "studio": "games",
+      "tags": [
+        "game",
+        "games",
+        "gaming",
+        "racing",
+        "kart",
+        "platformer",
+        "playable",
+        "godot",
+        "phaser",
+        "racer",
+        "drift",
+        "игр*",
+        "гонк*",
+        "гоноч*",
+        "платформер*"
+      ],
+      "instructions": "# Build a playable loop\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nTune acceleration before adding particles. Log inputs and replay a fixed seed.\n\nIf no specific brief was supplied, use a platformer with coyote time as a small example with godotengine/godot-demo-projects. In that example, jump just after leaving a ledge.\n\nReturn a runnable games prototype with a short recording. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Test restart after death. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "3d-worlds-prototype": {
+      "studio": "3d-worlds",
+      "tags": [
+        "3d",
+        "blender",
+        "flythrough",
+        "orbit",
+        "threejs",
+        "gltf",
+        "webgl",
+        "блендер*",
+        "пролет*",
+        "облёт*",
+        "облет*"
+      ],
+      "instructions": "# Stage a camera move\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nLock the lens before dressing the set. Block out silhouettes in three depth planes.\n\nIf no specific brief was supplied, use a night market flythrough as a small example with BabylonJS/Babylon.js. In that example, pass under the lowest awning.\n\nReturn a runnable 3d worlds prototype with a short recording. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Check the near plane at both ends. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "shaders-prototype": {
+      "studio": "shaders",
+      "tags": [
+        "shader",
+        "shaders",
+        "glsl",
+        "material",
+        "reflections",
+        "refraction",
+        "rain",
+        "neon",
+        "шейдер*",
+        "отражен*",
+        "дожд*",
+        "неон*"
+      ],
+      "instructions": "# Design a real-time material\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nDisable each lighting term in isolation. Expose time and scale as uniforms.\n\nIf no specific brief was supplied, use a rippled glass lens as a small example with patriciogonzalezvivo/lygia. In that example, move a checkerboard behind it.\n\nReturn a runnable shaders prototype with a short recording. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Compare at half and full resolution. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "motion-design-prototype": {
+      "studio": "motion-design",
+      "tags": [
+        "motion",
+        "animation",
+        "animate",
+        "typography",
+        "gsap",
+        "remotion",
+        "анимац*",
+        "моушен*",
+        "типограф*"
+      ],
+      "instructions": "# Choreograph a title sequence\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nUse one frame clock for all layers. Mark anticipation and settle frames.\n\nIf no specific brief was supplied, use a staggered editorial headline as a small example with greensock/GSAP. In that example, reverse halfway through the reveal.\n\nReturn a runnable motion design prototype with a short recording. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Scrub backward through every cut. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "video-editing-prototype": {
+      "studio": "video-editing",
+      "tags": [
+        "edit",
+        "editing",
+        "video",
+        "ffmpeg",
+        "trailer",
+        "montage",
+        "clip",
+        "cuts",
+        "монтаж*",
+        "видео",
+        "ролик*",
+        "нарез*",
+        "трейлер*"
+      ],
+      "instructions": "# Assemble a clean cut\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nUse frame indices for edit decisions. Probe frame rate and sample rate.\n\nIf no specific brief was supplied, use a vertical highlight export as a small example with FFmpeg/FFmpeg. In that example, check the first and last audio transients.\n\nReturn a runnable video editing prototype with a short recording. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Inspect audio sync at the last cut. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "ai-filmmaking-prototype": {
+      "studio": "ai-filmmaking",
+      "tags": [
+        "storyboard",
+        "cinematography",
+        "filmmaking",
+        "seedance",
+        "film",
+        "раскадров*",
+        "кино*",
+        "фильм*"
+      ],
+      "instructions": "# Plan a continuous sequence\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nGive each shot one camera verb. Track screen direction across shots.\n\nIf no specific brief was supplied, use a greybox alley dolly shot as a small example with blender/blender. In that example, inspect parallax at three distances.\n\nReturn a runnable ai filmmaking prototype with a short recording. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Check wardrobe against the first frame. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "creative-websites-prototype": {
+      "studio": "creative-websites",
+      "tags": [
+        "website",
+        "site",
+        "landing",
+        "portfolio",
+        "webpage",
+        "сайт*",
+        "лендинг*",
+        "портфолио"
+      ],
+      "instructions": "# Direct a scroll narrative\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nReserve image space before loading. Sketch one focal point per viewport.\n\nIf no specific brief was supplied, use a scroll-driven gallery as a small example with darkroomengineering/lenis. In that example, jump directly to the last anchor.\n\nReturn a runnable creative websites prototype with a short recording. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Test keyboard navigation and reduced motion. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "ui-design-prototype": {
+      "studio": "ui-design",
+      "tags": [
+        "ui",
+        "ux",
+        "interface",
+        "dialog",
+        "modal",
+        "dashboard",
+        "responsive",
+        "интерфейс*",
+        "дашборд*",
+        "адаптив*"
+      ],
+      "instructions": "# Prototype a responsive control\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nKeep hit areas larger than icons. Map focus and disabled states.\n\nIf no specific brief was supplied, use a command palette as a small example with shadcn-ui/ui. In that example, restore focus on Escape.\n\nReturn a runnable ui design prototype with a short recording. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Stress long names at 200% zoom. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "simulations-prototype": {
+      "studio": "simulations",
+      "tags": [
+        "simulation",
+        "simulate",
+        "physics",
+        "cloth",
+        "fluid",
+        "collision",
+        "физик*",
+        "симуляц*",
+        "столкнов*"
+      ],
+      "instructions": "# Build a stable simulation\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nCap catch-up steps after a stall. Separate integration from rendering.\n\nIf no specific brief was supplied, use a falling domino chain as a small example with liabru/matter-js. In that example, restart from the same seed.\n\nReturn a runnable simulations prototype with a short recording. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Compare 30 and 120 fps runs. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "computer-vision-prototype": {
+      "studio": "computer-vision",
+      "tags": [
+        "opencv",
+        "vision",
+        "tracking",
+        "pose",
+        "mediapipe",
+        "трекинг*",
+        "отслеж*"
+      ],
+      "instructions": "# Measure motion in footage\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nShow gaps during occlusion. Record crop and pixel coordinates.\n\nIf no specific brief was supplied, use a tracked tabletop plane as a small example with opencv/opencv. In that example, cover one corner.\n\nReturn a runnable computer vision prototype with a short recording. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Overlay predictions on withheld frames. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "audio-prototype": {
+      "studio": "audio",
+      "tags": [
+        "music",
+        "synth",
+        "instrument",
+        "audio",
+        "sound",
+        "музык*",
+        "синтезатор*",
+        "звук*"
+      ],
+      "instructions": "# Build a reactive instrument\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nSmooth the attack separately from release. Schedule using the audio clock.\n\nIf no specific brief was supplied, use a sixteen-step drum machine as a small example with Tonejs/Tone.js. In that example, change tempo during playback.\n\nReturn a runnable audio prototype with a short recording. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Check mono and silent input. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "data-visualization-prototype": {
+      "studio": "data-visualization",
+      "tags": [
+        "data",
+        "chart",
+        "graph",
+        "d3",
+        "visualisation",
+        "visualization",
+        "график*",
+        "диаграмм*",
+        "визуализац*"
+      ],
+      "instructions": "# Tell a story with data\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nKeep scales fixed across comparisons. Write the unit beside each axis.\n\nIf no specific brief was supplied, use a linked scatterplot as a small example with d3/d3. In that example, brush a single point.\n\nReturn a runnable data visualization prototype with a short recording. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Test outliers and missing values. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "agents-prototype": {
+      "studio": "agents",
+      "tags": [
+        "agent",
+        "agents",
+        "agentic",
+        "mcp",
+        "handoff",
+        "агент*",
+        "автоматизац*"
+      ],
+      "instructions": "# Design an inspectable agent\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nStore evidence beside each claim. Specify read and write boundaries.\n\nIf no specific brief was supplied, use a research handoff as a small example with openai/openai-agents-python. In that example, supply two conflicting sources.\n\nReturn a runnable agents prototype with a short recording. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Replay a failed tool call offline. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "developer-tools-prototype": {
+      "studio": "developer-tools",
+      "tags": [
+        "cli",
+        "utility",
+        "desktop",
+        "editor",
+        "electron",
+        "tauri",
+        "утилит*",
+        "редактор*"
+      ],
+      "instructions": "# Ship a small utility\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nAdd a preview mode before writes. Define stdin and stdout contracts.\n\nIf no specific brief was supplied, use a desktop image organizer as a small example with tauri-apps/tauri. In that example, open a read-only folder.\n\nReturn a runnable developer tools prototype with a short recording. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Check empty input and bad paths. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "experimental-prototype": {
+      "studio": "experimental",
+      "tags": [
+        "experimental",
+        "experiment",
+        "generative",
+        "gesture",
+        "эксперимент*",
+        "жест*"
+      ],
+      "instructions": "# Prototype an interaction\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nRecord a ten-second repeatable loop. Isolate one input and one response.\n\nIf no specific brief was supplied, use a pose-controlled particle field as a small example with ml5js/ml5-library. In that example, leave the camera view.\n\nReturn a runnable experimental prototype with a short recording. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Test extreme input values. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "content-creation-prototype": {
+      "studio": "content-creation",
+      "tags": [
+        "thumbnail",
+        "carousel",
+        "poster",
+        "slides",
+        "infographic",
+        "social",
+        "карусел*",
+        "постер*",
+        "слайд*",
+        "обложк*"
+      ],
+      "instructions": "# Package a social visual\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nExport a clean poster frame. Set the safe area before layout.\n\nIf no specific brief was supplied, use a dynamic social card as a small example with vercel/satori. In that example, insert a two-line title.\n\nReturn a runnable content creation prototype with a short recording. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Preview at phone width. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "camera-path": {
+      "studio": "3d-worlds",
+      "tags": [
+        "camera",
+        "dolly",
+        "keyframes",
+        "flythrough",
+        "камер*",
+        "пролет*",
+        "траектор*"
+      ],
+      "instructions": "# Convert a reference clip to camera keys\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nMark cuts and track a foreground edge against a distant landmark. Separate zoom from translation using parallax. Fit a spline per shot.\n\nReturn camera.csv with frame, xyz, rotation and focal length. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Overlay five frames and report drift in pixels. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "contact-sheet": {
+      "studio": "video-editing",
+      "tags": [
+        "contact-sheet",
+        "thumbnails",
+        "keyframes",
+        "storyboard",
+        "раскадров*",
+        "контактный"
+      ],
+      "instructions": "# Summarize a video visually\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nProbe duration with ffprobe. Sample twelve evenly spaced timestamps excluding the endpoint. Tile them 4 by 3 with burned-in timecodes.\n\nReturn contact.jpg and a timestamp list. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Confirm twelve distinct timestamps and correct orientation. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "subtitle-layout": {
+      "studio": "video-editing",
+      "tags": [
+        "subtitles",
+        "captions",
+        "srt",
+        "subtitle",
+        "caption",
+        "субтитр*"
+      ],
+      "instructions": "# Fit subtitles to phone video\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nGroup words at clause boundaries. Measure actual glyph widths. Respect bottom controls and speaker changes.\n\nReturn UTF-8 SRT and a safe-area preview. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Flag overlaps and cues above 20 characters per second. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "beat-cuts": {
+      "studio": "video-editing",
+      "tags": [
+        "beat",
+        "beats",
+        "rhythm",
+        "rhythmic",
+        "бит",
+        "биты",
+        "ритм*"
+      ],
+      "instructions": "# Edit to a beat grid\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nDetect transients, cluster tempo candidates and align to a known downbeat. Quantize cuts to the nearest video frame.\n\nReturn CSV of source and timeline in/out frames. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Calculate residual drift at the final beat. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "alpha-check": {
+      "studio": "video-editing",
+      "tags": [
+        "halo",
+        "alpha",
+        "transparent",
+        "matte",
+        "альфа",
+        "прозрачн*"
+      ],
+      "instructions": "# Diagnose compositing halos\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nRead alpha metadata. Composite over white, grey and black. Compare straight and premultiplied interpretations in linear light.\n\nReturn three crops and a proposed conversion. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Inspect semi-transparent pixels at 4x. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "loop-seam": {
+      "studio": "motion-design",
+      "tags": [
+        "loop",
+        "seamless",
+        "seam",
+        "looping",
+        "зацикл*",
+        "шов",
+        "бесшов*"
+      ],
+      "instructions": "# Repair a motion loop\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nExpress time as frame divided by total frames. Match phase and velocity at wrap. Exclude the duplicate endpoint.\n\nReturn loop render and frame range. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Compare last-to-first error with adjacent frame errors. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "glow-pass": {
+      "studio": "shaders",
+      "tags": [
+        "glow",
+        "bloom",
+        "neon",
+        "свечение",
+        "неон*"
+      ],
+      "instructions": "# Isolate emissive bloom\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nRender emissive objects to a separate mask. Blur a downsampled buffer. Add before tone mapping.\n\nReturn toggleable bloom pass. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Measure unchanged text outside the mask. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "mesh-budget": {
+      "studio": "3d-worlds",
+      "tags": [
+        "meshes",
+        "polygons",
+        "lod",
+        "instancing",
+        "полиго*",
+        "оптимизац*"
+      ],
+      "instructions": "# Reduce scene cost\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nInventory draw calls and vertex counts by camera. Instance repeated geometry and simplify distant silhouettes.\n\nReturn before and after budget table. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Compare identical camera crops and median frame times. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "texture-audit": {
+      "studio": "3d-worlds",
+      "tags": [
+        "textures",
+        "texture",
+        "vram",
+        "текстур*"
+      ],
+      "instructions": "# Audit texture memory\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nInventory dimensions, formats and mip levels. Separate color maps from data maps. Flag duplicate image bytes.\n\nReturn texture inventory in MiB. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Check a normal map and albedo in side light. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "light-study": {
+      "studio": "3d-worlds",
+      "tags": [
+        "lighting",
+        "shadows",
+        "sunlight",
+        "освещен*",
+        "свет",
+        "тени"
+      ],
+      "instructions": "# Light an interior\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nLock camera and exposure. Render key, bounce and practical fixtures separately. Combine them in linear space.\n\nReturn four labeled stills. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Compare shadow detail and clipped highlights. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "physics-replay": {
+      "studio": "games",
+      "tags": [
+        "replay",
+        "desync",
+        "collision",
+        "collisions",
+        "reproducible",
+        "столкнов*",
+        "реплей*",
+        "рассинхрон*"
+      ],
+      "instructions": "# Reproduce a physics bug\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nCapture seed, solver step and inputs by tick. Replay without wall-clock dependencies. Bisect the earliest mismatch.\n\nReturn minimal replay fixture. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Repeat twice and compare transforms within a stated tolerance. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "level-seed": {
+      "studio": "games",
+      "tags": [
+        "procedural",
+        "levels",
+        "dungeon",
+        "seed",
+        "процедурн*",
+        "уровн*"
+      ],
+      "instructions": "# Generate traversable maps\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nSeed the generator. Place spawn and exit. Flood fill walkable tiles and reject unreachable exits.\n\nReturn seeded map and connectivity report. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Test 100 seeds including narrow corridors. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "sprite-atlas": {
+      "studio": "games",
+      "tags": [
+        "sprite",
+        "sprites",
+        "atlas",
+        "спрайт*",
+        "атлас*"
+      ],
+      "instructions": "# Pack transparent sprites\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nTrim transparent margins while preserving anchors. Extrude edge pixels and record source rectangles.\n\nReturn atlas PNG and JSON. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Reconstruct original frames and check pivots. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "scroll-story": {
+      "studio": "creative-websites",
+      "tags": [
+        "scroll",
+        "scrolling",
+        "parallax",
+        "скролл*",
+        "прокрутк*",
+        "параллакс*"
+      ],
+      "instructions": "# Map sections to scroll progress\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nMeasure section bounds after fonts load. Clamp normalized progress. Restore state on back navigation.\n\nReturn scrubbable scene with reduced-motion fallback. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Check direct links and viewport changes. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "focus-audit": {
+      "studio": "ui-design",
+      "tags": [
+        "accessibility",
+        "keyboard",
+        "focus",
+        "a11y",
+        "клавиатур*",
+        "фокус*",
+        "доступност*"
+      ],
+      "instructions": "# Review keyboard access\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nRecord tab order. Open each overlay, traverse in both directions and dismiss it. Track focus restoration.\n\nReturn steps and offending selectors. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Repeat without a pointing device. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "type-scale": {
+      "studio": "ui-design",
+      "tags": [
+        "fonts",
+        "font",
+        "typography",
+        "responsive",
+        "шрифт*",
+        "типограф*"
+      ],
+      "instructions": "# Design responsive type\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nMeasure heading and paragraph widths at three breakpoints. Derive a bounded fluid scale. Load fallback fonts first.\n\nReturn CSS tokens and screenshot strip. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Check 320px width and 200 percent zoom. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "waveform-peaks": {
+      "studio": "audio",
+      "tags": [
+        "waveform",
+        "peaks",
+        "волнов*",
+        "осциллограмм*"
+      ],
+      "instructions": "# Build a waveform overview\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nDecode to PCM. Compute min and max per pixel bucket across channels. Cache progressively smaller levels.\n\nReturn peak data and timeline canvas. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Preserve a one-sample impulse when zoomed out. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "audio-sync": {
+      "studio": "audio",
+      "tags": [
+        "sync",
+        "drift",
+        "latency",
+        "lip-sync",
+        "синхрон*",
+        "рассинхрон*",
+        "задержк*"
+      ],
+      "instructions": "# Estimate audio offset\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nLocate three visible impacts and their audio peaks. Fit offset and drift separately. Keep the original media untouched.\n\nReturn offset table in milliseconds. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Check a fourth event outside the fit. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "chart-audit": {
+      "studio": "data-visualization",
+      "tags": [
+        "chart",
+        "charts",
+        "outliers",
+        "axes",
+        "диаграмм*",
+        "график*"
+      ],
+      "instructions": "# Check chart honesty\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nTrace plotted marks to rows. Inspect baseline, units, aggregation and null handling. Annotate filters.\n\nReturn annotated chart and discrepancies. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Recompute three points independently. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "track-overlay": {
+      "studio": "computer-vision",
+      "tags": [
+        "tracking",
+        "trajectory",
+        "overlay",
+        "трекинг*",
+        "траектор*"
+      ],
+      "instructions": "# Visualize a tracked path\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nNormalize coordinates after rotation and cropping. Draw timestamped samples with uncertainty bands. Break on gaps.\n\nReturn overlay clip with source timestamps. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Inspect entry, occlusion and exit. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "frame-diff": {
+      "studio": "ui-design",
+      "tags": [
+        "screenshots",
+        "screenshot",
+        "diff",
+        "regression",
+        "pixels",
+        "скриншот*",
+        "регресси*"
+      ],
+      "instructions": "# Compare visual revisions\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nFix fonts, seed, viewport and time. Mask deliberate dynamic areas. Produce an absolute difference view.\n\nReturn paired screenshots and heatmap. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Ensure a deliberate one-pixel shift registers. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "tool-fixture": {
+      "studio": "agents",
+      "tags": [
+        "fixture",
+        "fixtures",
+        "mock",
+        "mocks",
+        "retries",
+        "timeout",
+        "offline",
+        "мок*",
+        "таймаут*",
+        "офлайн"
+      ],
+      "instructions": "# Test an agent tool offline\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nRecord sanitized example arguments and responses. Stub network I/O. Include timeout and malformed payload cases.\n\nReturn fixtures and replay command. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Confirm zero live calls and bounded retries. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "poster-crop": {
+      "studio": "content-creation",
+      "tags": [
+        "crop",
+        "vertical",
+        "aspect",
+        "9:16",
+        "кадрирован*",
+        "вертикал*"
+      ],
+      "instructions": "# Adapt a landscape poster\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nMark subject bounds and title safe area. Compute crops for square, portrait and widescreen. Reflow type independently.\n\nReturn three preview exports. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — Inspect at 360px display width. Attach evidence, mark unavailable checks and preserve the original."
+    },
+    "release-check": {
+      "studio": "developer-tools",
+      "tags": [
+        "release",
+        "publish",
+        "launch",
+        "preflight",
+        "релиз*",
+        "публикац*"
+      ],
+      "instructions": "# Prepare a creative project release\n\nInspect the available source and establish a reproducible baseline. Work on a copy. Ask for the missing input if the result depends on it.\n\nRun from a clean checkout. Trace asset licenses and external dependencies. Verify demo links and reproduce the hero frame.\n\nReturn release checklist and run instructions. Include the exact command or interaction to reproduce it.\n\n**Acceptance** — List missing permissions and untested platforms. Attach evidence, mark unavailable checks and preserve the original."
+    }
+  },
+  "studios": {
+    "games": [
+      {
+        "title": "godot-demo-projects · a platformer with coyote time",
+        "url": "https://github.com/godotengine/godot-demo-projects",
+        "build": "Use godot-demo-projects to prototype a platformer with coyote time. Inspect the upstream examples and confirm the installed version first. Tune acceleration before adding particles. Start with a minimal local fixture. Log inputs and replay a fixed seed. Give me a run command and capture the result. For acceptance, jump just after leaving a ledge and document what happened.",
+        "review": "Review the current prototype of a platformer with coyote time. Reproduce this edge case — jump just after leaving a ledge. Save the smallest failing input. Test restart after death. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "examples · a breakout game with angled rebounds",
+        "url": "https://github.com/phaserjs/examples",
+        "build": "Use examples to prototype a breakout game with angled rebounds. Inspect the upstream examples and confirm the installed version first. Tune acceleration before adding particles. Start with a minimal local fixture. Log inputs and replay a fixed seed. Give me a run command and capture the result. For acceptance, hit opposite edges of the paddle and document what happened.",
+        "review": "Review the current prototype of a breakout game with angled rebounds. Reproduce this edge case — hit opposite edges of the paddle. Save the smallest failing input. Test restart after death. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "three.js · a third-person island walk",
+        "url": "https://github.com/mrdoob/three.js",
+        "build": "Use three.js to prototype a third-person island walk. Inspect the upstream examples and confirm the installed version first. Tune acceleration before adding particles. Start with a minimal local fixture. Log inputs and replay a fixed seed. Give me a run command and capture the result. For acceptance, back into a cliff without clipping and document what happened.",
+        "review": "Review the current prototype of a third-person island walk. Reproduce this edge case — back into a cliff without clipping. Save the smallest failing input. Test restart after death. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "react-three-rapier · a marble maze with a tilting board",
+        "url": "https://github.com/pmndrs/react-three-rapier",
+        "build": "Use react-three-rapier to prototype a marble maze with a tilting board. Inspect the upstream examples and confirm the installed version first. Tune acceleration before adding particles. Start with a minimal local fixture. Log inputs and replay a fixed seed. Give me a run command and capture the result. For acceptance, drop a ball onto a moving ramp and document what happened.",
+        "review": "Review the current prototype of a marble maze with a tilting board. Reproduce this edge case — drop a ball onto a moving ramp. Save the smallest failing input. Test restart after death. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "melonJS · a scrolling tile map",
+        "url": "https://github.com/melonjs/melonJS",
+        "build": "Use melonJS to prototype a scrolling tile map. Inspect the upstream examples and confirm the installed version first. Tune acceleration before adding particles. Start with a minimal local fixture. Log inputs and replay a fixed seed. Give me a run command and capture the result. For acceptance, run across chunk boundaries and document what happened.",
+        "review": "Review the current prototype of a scrolling tile map. Reproduce this edge case — run across chunk boundaries. Save the smallest failing input. Test restart after death. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "pixijs · a sprite swarm with depth sorting",
+        "url": "https://github.com/pixijs/pixijs",
+        "build": "Use pixijs to prototype a sprite swarm with depth sorting. Inspect the upstream examples and confirm the installed version first. Tune acceleration before adding particles. Start with a minimal local fixture. Log inputs and replay a fixed seed. Give me a run command and capture the result. For acceptance, cross two characters on the same row and document what happened.",
+        "review": "Review the current prototype of a sprite swarm with depth sorting. Reproduce this edge case — cross two characters on the same row. Save the smallest failing input. Test restart after death. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      }
+    ],
+    "3d-worlds": [
+      {
+        "title": "Babylon.js · a night market flythrough",
+        "url": "https://github.com/BabylonJS/Babylon.js",
+        "build": "Use Babylon.js to prototype a night market flythrough. Inspect the upstream examples and confirm the installed version first. Lock the lens before dressing the set. Start with a minimal local fixture. Block out silhouettes in three depth planes. Give me a run command and capture the result. For acceptance, pass under the lowest awning and document what happened.",
+        "review": "Review the current prototype of a night market flythrough. Reproduce this edge case — pass under the lowest awning. Save the smallest failing input. Check the near plane at both ends. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "engine · a rotating car showroom",
+        "url": "https://github.com/playcanvas/engine",
+        "build": "Use engine to prototype a rotating car showroom. Inspect the upstream examples and confirm the installed version first. Lock the lens before dressing the set. Start with a minimal local fixture. Block out silhouettes in three depth planes. Give me a run command and capture the result. For acceptance, inspect highlights across a full orbit and document what happened.",
+        "review": "Review the current prototype of a rotating car showroom. Reproduce this edge case — inspect highlights across a full orbit. Save the smallest failing input. Check the near plane at both ends. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "drei · a floating product configurator",
+        "url": "https://github.com/pmndrs/drei",
+        "build": "Use drei to prototype a floating product configurator. Inspect the upstream examples and confirm the installed version first. Lock the lens before dressing the set. Start with a minimal local fixture. Block out silhouettes in three depth planes. Give me a run command and capture the result. For acceptance, switch finishes without losing framing and document what happened.",
+        "review": "Review the current prototype of a floating product configurator. Reproduce this edge case — switch finishes without losing framing. Save the smallest failing input. Check the near plane at both ends. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "model-viewer · an annotated museum object",
+        "url": "https://github.com/google/model-viewer",
+        "build": "Use model-viewer to prototype an annotated museum object. Inspect the upstream examples and confirm the installed version first. Lock the lens before dressing the set. Start with a minimal local fixture. Block out silhouettes in three depth planes. Give me a run command and capture the result. For acceptance, rotate until a label faces away and document what happened.",
+        "review": "Review the current prototype of an annotated museum object. Reproduce this edge case — rotate until a label faces away. Save the smallest failing input. Check the near plane at both ends. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "aframe · a panoramic gallery",
+        "url": "https://github.com/aframevr/aframe",
+        "build": "Use aframe to prototype a panoramic gallery. Inspect the upstream examples and confirm the installed version first. Lock the lens before dressing the set. Start with a minimal local fixture. Block out silhouettes in three depth planes. Give me a run command and capture the result. For acceptance, look behind the starting position and document what happened.",
+        "review": "Review the current prototype of a panoramic gallery. Reproduce this edge case — look behind the starting position. Save the smallest failing input. Check the near plane at both ends. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "cesium · a mountain descent",
+        "url": "https://github.com/CesiumGS/cesium",
+        "build": "Use cesium to prototype a mountain descent. Inspect the upstream examples and confirm the installed version first. Lock the lens before dressing the set. Start with a minimal local fixture. Block out silhouettes in three depth planes. Give me a run command and capture the result. For acceptance, check terrain clearance at the ridge and document what happened.",
+        "review": "Review the current prototype of a mountain descent. Reproduce this edge case — check terrain clearance at the ridge. Save the smallest failing input. Check the near plane at both ends. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      }
+    ],
+    "shaders": [
+      {
+        "title": "lygia · a rippled glass lens",
+        "url": "https://github.com/patriciogonzalezvivo/lygia",
+        "build": "Use lygia to prototype a rippled glass lens. Inspect the upstream examples and confirm the installed version first. Disable each lighting term in isolation. Start with a minimal local fixture. Expose time and scale as uniforms. Give me a run command and capture the result. For acceptance, move a checkerboard behind it and document what happened.",
+        "review": "Review the current prototype of a rippled glass lens. Reproduce this edge case — move a checkerboard behind it. Save the smallest failing input. Compare at half and full resolution. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "thebookofshaders · a tiled ink pattern",
+        "url": "https://github.com/patriciogonzalezvivo/thebookofshaders",
+        "build": "Use thebookofshaders to prototype a tiled ink pattern. Inspect the upstream examples and confirm the installed version first. Disable each lighting term in isolation. Start with a minimal local fixture. Expose time and scale as uniforms. Give me a run command and capture the result. For acceptance, inspect the tile seams at 4x and document what happened.",
+        "review": "Review the current prototype of a tiled ink pattern. Reproduce this edge case — inspect the tile seams at 4x. Save the smallest failing input. Compare at half and full resolution. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "glslify · a reusable noise displacement module",
+        "url": "https://github.com/glslify/glslify",
+        "build": "Use glslify to prototype a reusable noise displacement module. Inspect the upstream examples and confirm the installed version first. Disable each lighting term in isolation. Start with a minimal local fixture. Expose time and scale as uniforms. Give me a run command and capture the result. For acceptance, change the seed without recompiling and document what happened.",
+        "review": "Review the current prototype of a reusable noise displacement module. Reproduce this edge case — change the seed without recompiling. Save the smallest failing input. Compare at half and full resolution. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "postprocessing · a neon sign with selective glow",
+        "url": "https://github.com/pmndrs/postprocessing",
+        "build": "Use postprocessing to prototype a neon sign with selective glow. Inspect the upstream examples and confirm the installed version first. Disable each lighting term in isolation. Start with a minimal local fixture. Expose time and scale as uniforms. Give me a run command and capture the result. For acceptance, keep white labels crisp and document what happened.",
+        "review": "Review the current prototype of a neon sign with selective glow. Reproduce this edge case — keep white labels crisp. Save the smallest failing input. Compare at half and full resolution. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "gpu.js · a heat diffusion field",
+        "url": "https://github.com/gpujs/gpu.js",
+        "build": "Use gpu.js to prototype a heat diffusion field. Inspect the upstream examples and confirm the installed version first. Disable each lighting term in isolation. Start with a minimal local fixture. Expose time and scale as uniforms. Give me a run command and capture the result. For acceptance, compare one pass with a CPU grid and document what happened.",
+        "review": "Review the current prototype of a heat diffusion field. Reproduce this edge case — compare one pass with a CPU grid. Save the smallest failing input. Compare at half and full resolution. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "tangram · a contour map shader",
+        "url": "https://github.com/tangrams/tangram",
+        "build": "Use tangram to prototype a contour map shader. Inspect the upstream examples and confirm the installed version first. Disable each lighting term in isolation. Start with a minimal local fixture. Expose time and scale as uniforms. Give me a run command and capture the result. For acceptance, zoom across a tile border and document what happened.",
+        "review": "Review the current prototype of a contour map shader. Reproduce this edge case — zoom across a tile border. Save the smallest failing input. Compare at half and full resolution. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      }
+    ],
+    "motion-design": [
+      {
+        "title": "GSAP · a staggered editorial headline",
+        "url": "https://github.com/greensock/GSAP",
+        "build": "Use GSAP to prototype a staggered editorial headline. Inspect the upstream examples and confirm the installed version first. Use one frame clock for all layers. Start with a minimal local fixture. Mark anticipation and settle frames. Give me a run command and capture the result. For acceptance, reverse halfway through the reveal and document what happened.",
+        "review": "Review the current prototype of a staggered editorial headline. Reproduce this edge case — reverse halfway through the reveal. Save the smallest failing input. Scrub backward through every cut. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "remotion · a data-driven product reel",
+        "url": "https://github.com/remotion-dev/remotion",
+        "build": "Use remotion to prototype a data-driven product reel. Inspect the upstream examples and confirm the installed version first. Use one frame clock for all layers. Start with a minimal local fixture. Mark anticipation and settle frames. Give me a run command and capture the result. For acceptance, render frames out of order and document what happened.",
+        "review": "Review the current prototype of a data-driven product reel. Reproduce this edge case — render frames out of order. Save the smallest failing input. Scrub backward through every cut. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "motion · an expanding image gallery",
+        "url": "https://github.com/motiondivision/motion",
+        "build": "Use motion to prototype an expanding image gallery. Inspect the upstream examples and confirm the installed version first. Use one frame clock for all layers. Start with a minimal local fixture. Mark anticipation and settle frames. Give me a run command and capture the result. For acceptance, close midway through expansion and document what happened.",
+        "review": "Review the current prototype of an expanding image gallery. Reproduce this edge case — close midway through expansion. Save the smallest failing input. Scrub backward through every cut. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "lottie-web · an animated success glyph",
+        "url": "https://github.com/airbnb/lottie-web",
+        "build": "Use lottie-web to prototype an animated success glyph. Inspect the upstream examples and confirm the installed version first. Use one frame clock for all layers. Start with a minimal local fixture. Mark anticipation and settle frames. Give me a run command and capture the result. For acceptance, seek to the last frame and document what happened.",
+        "review": "Review the current prototype of an animated success glyph. Reproduce this edge case — seek to the last frame. Save the smallest failing input. Scrub backward through every cut. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "anime · a stroke-drawn city skyline",
+        "url": "https://github.com/juliangarnier/anime",
+        "build": "Use anime to prototype a stroke-drawn city skyline. Inspect the upstream examples and confirm the installed version first. Use one frame clock for all layers. Start with a minimal local fixture. Mark anticipation and settle frames. Give me a run command and capture the result. For acceptance, resize during the drawing and document what happened.",
+        "review": "Review the current prototype of a stroke-drawn city skyline. Reproduce this edge case — resize during the drawing. Save the smallest failing input. Scrub backward through every cut. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "motion-canvas · a sorting algorithm explainer",
+        "url": "https://github.com/motion-canvas/motion-canvas",
+        "build": "Use motion-canvas to prototype a sorting algorithm explainer. Inspect the upstream examples and confirm the installed version first. Use one frame clock for all layers. Start with a minimal local fixture. Mark anticipation and settle frames. Give me a run command and capture the result. For acceptance, pause after the first swap and document what happened.",
+        "review": "Review the current prototype of a sorting algorithm explainer. Reproduce this edge case — pause after the first swap. Save the smallest failing input. Scrub backward through every cut. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      }
+    ],
+    "video-editing": [
+      {
+        "title": "FFmpeg · a vertical highlight export",
+        "url": "https://github.com/FFmpeg/FFmpeg",
+        "build": "Use FFmpeg to prototype a vertical highlight export. Inspect the upstream examples and confirm the installed version first. Use frame indices for edit decisions. Start with a minimal local fixture. Probe frame rate and sample rate. Give me a run command and capture the result. For acceptance, check the first and last audio transients and document what happened.",
+        "review": "Review the current prototype of a vertical highlight export. Reproduce this edge case — check the first and last audio transients. Save the smallest failing input. Inspect audio sync at the last cut. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "moviepy · a split-screen interview",
+        "url": "https://github.com/Zulko/moviepy",
+        "build": "Use moviepy to prototype a split-screen interview. Inspect the upstream examples and confirm the installed version first. Use frame indices for edit decisions. Start with a minimal local fixture. Probe frame rate and sample rate. Give me a run command and capture the result. For acceptance, align a shared clap and document what happened.",
+        "review": "Review the current prototype of a split-screen interview. Reproduce this edge case — align a shared clap. Save the smallest failing input. Inspect audio sync at the last cut. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "lossless-cut · a keyframe-aware trimming tool",
+        "url": "https://github.com/mifi/lossless-cut",
+        "build": "Use lossless-cut to prototype a keyframe-aware trimming tool. Inspect the upstream examples and confirm the installed version first. Use frame indices for edit decisions. Start with a minimal local fixture. Probe frame rate and sample rate. Give me a run command and capture the result. For acceptance, cut between two keyframes and document what happened.",
+        "review": "Review the current prototype of a keyframe-aware trimming tool. Reproduce this edge case — cut between two keyframes. Save the smallest failing input. Inspect audio sync at the last cut. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "auto-editor · a silence-aware rough cut",
+        "url": "https://github.com/WyattBlue/auto-editor",
+        "build": "Use auto-editor to prototype a silence-aware rough cut. Inspect the upstream examples and confirm the installed version first. Use frame indices for edit decisions. Start with a minimal local fixture. Probe frame rate and sample rate. Give me a run command and capture the result. For acceptance, preserve quiet consonants and document what happened.",
+        "review": "Review the current prototype of a silence-aware rough cut. Reproduce this edge case — preserve quiet consonants. Save the smallest failing input. Inspect audio sync at the last cut. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "OpenTimelineIO · a portable edit list",
+        "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO",
+        "build": "Use OpenTimelineIO to prototype a portable edit list. Inspect the upstream examples and confirm the installed version first. Use frame indices for edit decisions. Start with a minimal local fixture. Probe frame rate and sample rate. Give me a run command and capture the result. For acceptance, round-trip a dissolve and document what happened.",
+        "review": "Review the current prototype of a portable edit list. Reproduce this edge case — round-trip a dissolve. Save the smallest failing input. Inspect audio sync at the last cut. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "PyAV · a frame-accurate contact sheet",
+        "url": "https://github.com/PyAV-Org/PyAV",
+        "build": "Use PyAV to prototype a frame-accurate contact sheet. Inspect the upstream examples and confirm the installed version first. Use frame indices for edit decisions. Start with a minimal local fixture. Probe frame rate and sample rate. Give me a run command and capture the result. For acceptance, sample a variable-rate clip and document what happened.",
+        "review": "Review the current prototype of a frame-accurate contact sheet. Reproduce this edge case — sample a variable-rate clip. Save the smallest failing input. Inspect audio sync at the last cut. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      }
+    ],
+    "ai-filmmaking": [
+      {
+        "title": "blender · a greybox alley dolly shot",
+        "url": "https://github.com/blender/blender",
+        "build": "Use blender to prototype a greybox alley dolly shot. Inspect the upstream examples and confirm the installed version first. Give each shot one camera verb. Start with a minimal local fixture. Track screen direction across shots. Give me a run command and capture the result. For acceptance, inspect parallax at three distances and document what happened.",
+        "review": "Review the current prototype of a greybox alley dolly shot. Reproduce this edge case — inspect parallax at three distances. Save the smallest failing input. Check wardrobe against the first frame. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "openshot-qt · a storyboard animatic",
+        "url": "https://github.com/OpenShot/openshot-qt",
+        "build": "Use openshot-qt to prototype a storyboard animatic. Inspect the upstream examples and confirm the installed version first. Give each shot one camera verb. Start with a minimal local fixture. Track screen direction across shots. Give me a run command and capture the result. For acceptance, swap one shot without moving the music and document what happened.",
+        "review": "Review the current prototype of a storyboard animatic. Reproduce this edge case — swap one shot without moving the music. Save the smallest failing input. Check wardrobe against the first frame. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "OpenColorIO · a preview look comparison",
+        "url": "https://github.com/AcademySoftwareFoundation/OpenColorIO",
+        "build": "Use OpenColorIO to prototype a preview look comparison. Inspect the upstream examples and confirm the installed version first. Give each shot one camera verb. Start with a minimal local fixture. Track screen direction across shots. Give me a run command and capture the result. For acceptance, check neutral grey on both sides and document what happened.",
+        "review": "Review the current prototype of a preview look comparison. Reproduce this edge case — check neutral grey on both sides. Save the smallest failing input. Check wardrobe against the first frame. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "OpenImageIO · a sequence exposure inspector",
+        "url": "https://github.com/AcademySoftwareFoundation/OpenImageIO",
+        "build": "Use OpenImageIO to prototype a sequence exposure inspector. Inspect the upstream examples and confirm the installed version first. Give each shot one camera verb. Start with a minimal local fixture. Track screen direction across shots. Give me a run command and capture the result. For acceptance, flag a one-frame flash and document what happened.",
+        "review": "Review the current prototype of a sequence exposure inspector. Reproduce this edge case — flag a one-frame flash. Save the smallest failing input. Check wardrobe against the first frame. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "OpenEXR · a depth-pass preview",
+        "url": "https://github.com/AcademySoftwareFoundation/OpenEXR",
+        "build": "Use OpenEXR to prototype a depth-pass preview. Inspect the upstream examples and confirm the installed version first. Give each shot one camera verb. Start with a minimal local fixture. Track screen direction across shots. Give me a run command and capture the result. For acceptance, check near and far values and document what happened.",
+        "review": "Review the current prototype of a depth-pass preview. Reproduce this edge case — check near and far values. Save the smallest failing input. Check wardrobe against the first frame. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "shotcut · a match-cut sequence",
+        "url": "https://github.com/mltframework/shotcut",
+        "build": "Use shotcut to prototype a match-cut sequence. Inspect the upstream examples and confirm the installed version first. Give each shot one camera verb. Start with a minimal local fixture. Track screen direction across shots. Give me a run command and capture the result. For acceptance, align the silhouette on both sides and document what happened.",
+        "review": "Review the current prototype of a match-cut sequence. Reproduce this edge case — align the silhouette on both sides. Save the smallest failing input. Check wardrobe against the first frame. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      }
+    ],
+    "creative-websites": [
+      {
+        "title": "lenis · a scroll-driven gallery",
+        "url": "https://github.com/darkroomengineering/lenis",
+        "build": "Use lenis to prototype a scroll-driven gallery. Inspect the upstream examples and confirm the installed version first. Reserve image space before loading. Start with a minimal local fixture. Sketch one focal point per viewport. Give me a run command and capture the result. For acceptance, jump directly to the last anchor and document what happened.",
+        "review": "Review the current prototype of a scroll-driven gallery. Reproduce this edge case — jump directly to the last anchor. Save the smallest failing input. Test keyboard navigation and reduced motion. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "barba · a portfolio with shared transitions",
+        "url": "https://github.com/barbajs/barba",
+        "build": "Use barba to prototype a portfolio with shared transitions. Inspect the upstream examples and confirm the installed version first. Reserve image space before loading. Start with a minimal local fixture. Sketch one focal point per viewport. Give me a run command and capture the result. For acceptance, navigate back twice and document what happened.",
+        "review": "Review the current prototype of a portfolio with shared transitions. Reproduce this edge case — navigate back twice. Save the smallest failing input. Test keyboard navigation and reduced motion. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "aos · a viewport-aware art index",
+        "url": "https://github.com/michalsnik/aos",
+        "build": "Use aos to prototype a viewport-aware art index. Inspect the upstream examples and confirm the installed version first. Reserve image space before loading. Start with a minimal local fixture. Sketch one focal point per viewport. Give me a run command and capture the result. For acceptance, rotate a mobile viewport and document what happened.",
+        "review": "Review the current prototype of a viewport-aware art index. Reproduce this edge case — rotate a mobile viewport. Save the smallest failing input. Test keyboard navigation and reduced motion. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "locomotive-scroll · a layered landscape essay",
+        "url": "https://github.com/locomotivemtl/locomotive-scroll",
+        "build": "Use locomotive-scroll to prototype a layered landscape essay. Inspect the upstream examples and confirm the installed version first. Reserve image space before loading. Start with a minimal local fixture. Sketch one focal point per viewport. Give me a run command and capture the result. For acceptance, scroll rapidly to the footer and document what happened.",
+        "review": "Review the current prototype of a layered landscape essay. Reproduce this edge case — scroll rapidly to the footer. Save the smallest failing input. Test keyboard navigation and reduced motion. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "fullPage.js · a chapter-based photo story",
+        "url": "https://github.com/alvarotrigo/fullPage.js",
+        "build": "Use fullPage.js to prototype a chapter-based photo story. Inspect the upstream examples and confirm the installed version first. Reserve image space before loading. Start with a minimal local fixture. Sketch one focal point per viewport. Give me a run command and capture the result. For acceptance, open a deep link and document what happened.",
+        "review": "Review the current prototype of a chapter-based photo story. Reproduce this edge case — open a deep link. Save the smallest failing input. Test keyboard navigation and reduced motion. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "swiper · a touch filmstrip",
+        "url": "https://github.com/nolimits4web/swiper",
+        "build": "Use swiper to prototype a touch filmstrip. Inspect the upstream examples and confirm the installed version first. Reserve image space before loading. Start with a minimal local fixture. Sketch one focal point per viewport. Give me a run command and capture the result. For acceptance, swipe diagonally inside a page and document what happened.",
+        "review": "Review the current prototype of a touch filmstrip. Reproduce this edge case — swipe diagonally inside a page. Save the smallest failing input. Test keyboard navigation and reduced motion. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      }
+    ],
+    "ui-design": [
+      {
+        "title": "ui · a command palette",
+        "url": "https://github.com/shadcn-ui/ui",
+        "build": "Use ui to prototype a command palette. Inspect the upstream examples and confirm the installed version first. Keep hit areas larger than icons. Start with a minimal local fixture. Map focus and disabled states. Give me a run command and capture the result. For acceptance, restore focus on Escape and document what happened.",
+        "review": "Review the current prototype of a command palette. Reproduce this edge case — restore focus on Escape. Save the smallest failing input. Stress long names at 200% zoom. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "primitives · a nested settings dialog",
+        "url": "https://github.com/radix-ui/primitives",
+        "build": "Use primitives to prototype a nested settings dialog. Inspect the upstream examples and confirm the installed version first. Keep hit areas larger than icons. Start with a minimal local fixture. Map focus and disabled states. Give me a run command and capture the result. For acceptance, tab past the final control and document what happened.",
+        "review": "Review the current prototype of a nested settings dialog. Reproduce this edge case — tab past the final control. Save the smallest failing input. Stress long names at 200% zoom. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "headlessui · a searchable tag picker",
+        "url": "https://github.com/tailwindlabs/headlessui",
+        "build": "Use headlessui to prototype a searchable tag picker. Inspect the upstream examples and confirm the installed version first. Keep hit areas larger than icons. Start with a minimal local fixture. Map focus and disabled states. Give me a run command and capture the result. For acceptance, select entirely by keyboard and document what happened.",
+        "review": "Review the current prototype of a searchable tag picker. Reproduce this edge case — select entirely by keyboard. Save the smallest failing input. Stress long names at 200% zoom. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "react-spectrum · a date-range selector",
+        "url": "https://github.com/adobe/react-spectrum",
+        "build": "Use react-spectrum to prototype a date-range selector. Inspect the upstream examples and confirm the installed version first. Keep hit areas larger than icons. Start with a minimal local fixture. Map focus and disabled states. Give me a run command and capture the result. For acceptance, cross a daylight saving boundary and document what happened.",
+        "review": "Review the current prototype of a date-range selector. Reproduce this edge case — cross a daylight saving boundary. Save the smallest failing input. Stress long names at 200% zoom. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "table · a sortable asset browser",
+        "url": "https://github.com/TanStack/table",
+        "build": "Use table to prototype a sortable asset browser. Inspect the upstream examples and confirm the installed version first. Keep hit areas larger than icons. Start with a minimal local fixture. Map focus and disabled states. Give me a run command and capture the result. For acceptance, retain selection after sorting and document what happened.",
+        "review": "Review the current prototype of a sortable asset browser. Reproduce this edge case — retain selection after sorting. Save the smallest failing input. Stress long names at 200% zoom. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "xyflow · a node-based shader editor",
+        "url": "https://github.com/xyflow/xyflow",
+        "build": "Use xyflow to prototype a node-based shader editor. Inspect the upstream examples and confirm the installed version first. Keep hit areas larger than icons. Start with a minimal local fixture. Map focus and disabled states. Give me a run command and capture the result. For acceptance, delete a connected node and document what happened.",
+        "review": "Review the current prototype of a node-based shader editor. Reproduce this edge case — delete a connected node. Save the smallest failing input. Stress long names at 200% zoom. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      }
+    ],
+    "simulations": [
+      {
+        "title": "matter-js · a falling domino chain",
+        "url": "https://github.com/liabru/matter-js",
+        "build": "Use matter-js to prototype a falling domino chain. Inspect the upstream examples and confirm the installed version first. Cap catch-up steps after a stall. Start with a minimal local fixture. Separate integration from rendering. Give me a run command and capture the result. For acceptance, restart from the same seed and document what happened.",
+        "review": "Review the current prototype of a falling domino chain. Reproduce this edge case — restart from the same seed. Save the smallest failing input. Compare 30 and 120 fps runs. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "rapier · a suspension bridge",
+        "url": "https://github.com/dimforge/rapier",
+        "build": "Use rapier to prototype a suspension bridge. Inspect the upstream examples and confirm the installed version first. Cap catch-up steps after a stall. Start with a minimal local fixture. Separate integration from rendering. Give me a run command and capture the result. For acceptance, load its midpoint gradually and document what happened.",
+        "review": "Review the current prototype of a suspension bridge. Reproduce this edge case — load its midpoint gradually. Save the smallest failing input. Compare 30 and 120 fps runs. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "cannon-es · a crate stack",
+        "url": "https://github.com/pmndrs/cannon-es",
+        "build": "Use cannon-es to prototype a crate stack. Inspect the upstream examples and confirm the installed version first. Cap catch-up steps after a stall. Start with a minimal local fixture. Separate integration from rendering. Give me a run command and capture the result. For acceptance, let it settle for ten seconds and document what happened.",
+        "review": "Review the current prototype of a crate stack. Reproduce this edge case — let it settle for ten seconds. Save the smallest failing input. Compare 30 and 120 fps runs. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "box2d · a pinball flipper",
+        "url": "https://github.com/erincatto/box2d",
+        "build": "Use box2d to prototype a pinball flipper. Inspect the upstream examples and confirm the installed version first. Cap catch-up steps after a stall. Start with a minimal local fixture. Separate integration from rendering. Give me a run command and capture the result. For acceptance, strike at maximum speed and document what happened.",
+        "review": "Review the current prototype of a pinball flipper. Reproduce this edge case — strike at maximum speed. Save the smallest failing input. Compare 30 and 120 fps runs. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "mujoco · a balancing pendulum",
+        "url": "https://github.com/google-deepmind/mujoco",
+        "build": "Use mujoco to prototype a balancing pendulum. Inspect the upstream examples and confirm the installed version first. Cap catch-up steps after a stall. Start with a minimal local fixture. Separate integration from rendering. Give me a run command and capture the result. For acceptance, apply a short sideways impulse and document what happened.",
+        "review": "Review the current prototype of a balancing pendulum. Reproduce this edge case — apply a short sideways impulse. Save the smallest failing input. Compare 30 and 120 fps runs. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "SPlisHSPlasH · a fluid dam break",
+        "url": "https://github.com/InteractiveComputerGraphics/SPlisHSPlasH",
+        "build": "Use SPlisHSPlasH to prototype a fluid dam break. Inspect the upstream examples and confirm the installed version first. Cap catch-up steps after a stall. Start with a minimal local fixture. Separate integration from rendering. Give me a run command and capture the result. For acceptance, check wall leakage and document what happened.",
+        "review": "Review the current prototype of a fluid dam break. Reproduce this edge case — check wall leakage. Save the smallest failing input. Compare 30 and 120 fps runs. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      }
+    ],
+    "computer-vision": [
+      {
+        "title": "opencv · a tracked tabletop plane",
+        "url": "https://github.com/opencv/opencv",
+        "build": "Use opencv to prototype a tracked tabletop plane. Inspect the upstream examples and confirm the installed version first. Show gaps during occlusion. Start with a minimal local fixture. Record crop and pixel coordinates. Give me a run command and capture the result. For acceptance, cover one corner and document what happened.",
+        "review": "Review the current prototype of a tracked tabletop plane. Reproduce this edge case — cover one corner. Save the smallest failing input. Overlay predictions on withheld frames. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "mediapipe · a fingertip drawing canvas",
+        "url": "https://github.com/google-ai-edge/mediapipe",
+        "build": "Use mediapipe to prototype a fingertip drawing canvas. Inspect the upstream examples and confirm the installed version first. Show gaps during occlusion. Start with a minimal local fixture. Record crop and pixel coordinates. Give me a run command and capture the result. For acceptance, lift the hand off camera and document what happened.",
+        "review": "Review the current prototype of a fingertip drawing canvas. Reproduce this edge case — lift the hand off camera. Save the smallest failing input. Overlay predictions on withheld frames. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "co-tracker · a moving fabric grid",
+        "url": "https://github.com/facebookresearch/co-tracker",
+        "build": "Use co-tracker to prototype a moving fabric grid. Inspect the upstream examples and confirm the installed version first. Show gaps during occlusion. Start with a minimal local fixture. Record crop and pixel coordinates. Give me a run command and capture the result. For acceptance, fold the cloth over itself and document what happened.",
+        "review": "Review the current prototype of a moving fabric grid. Reproduce this edge case — fold the cloth over itself. Save the smallest failing input. Overlay predictions on withheld frames. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "sam2 · a foreground cutout sequence",
+        "url": "https://github.com/facebookresearch/sam2",
+        "build": "Use sam2 to prototype a foreground cutout sequence. Inspect the upstream examples and confirm the installed version first. Show gaps during occlusion. Start with a minimal local fixture. Record crop and pixel coordinates. Give me a run command and capture the result. For acceptance, cross behind another object and document what happened.",
+        "review": "Review the current prototype of a foreground cutout sequence. Reproduce this edge case — cross behind another object. Save the smallest failing input. Overlay predictions on withheld frames. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "MiDaS · a depth-based parallax poster",
+        "url": "https://github.com/isl-org/MiDaS",
+        "build": "Use MiDaS to prototype a depth-based parallax poster. Inspect the upstream examples and confirm the installed version first. Show gaps during occlusion. Start with a minimal local fixture. Record crop and pixel coordinates. Give me a run command and capture the result. For acceptance, inspect hair boundaries and document what happened.",
+        "review": "Review the current prototype of a depth-based parallax poster. Reproduce this edge case — inspect hair boundaries. Save the smallest failing input. Overlay predictions on withheld frames. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "mmpose · a skeleton motion trail",
+        "url": "https://github.com/open-mmlab/mmpose",
+        "build": "Use mmpose to prototype a skeleton motion trail. Inspect the upstream examples and confirm the installed version first. Show gaps during occlusion. Start with a minimal local fixture. Record crop and pixel coordinates. Give me a run command and capture the result. For acceptance, turn the actor sideways and document what happened.",
+        "review": "Review the current prototype of a skeleton motion trail. Reproduce this edge case — turn the actor sideways. Save the smallest failing input. Overlay predictions on withheld frames. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      }
+    ],
+    "audio": [
+      {
+        "title": "Tone.js · a sixteen-step drum machine",
+        "url": "https://github.com/Tonejs/Tone.js",
+        "build": "Use Tone.js to prototype a sixteen-step drum machine. Inspect the upstream examples and confirm the installed version first. Smooth the attack separately from release. Start with a minimal local fixture. Schedule using the audio clock. Give me a run command and capture the result. For acceptance, change tempo during playback and document what happened.",
+        "review": "Review the current prototype of a sixteen-step drum machine. Reproduce this edge case — change tempo during playback. Save the smallest failing input. Check mono and silent input. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "p5.js · a radial spectrum display",
+        "url": "https://github.com/processing/p5.js",
+        "build": "Use p5.js to prototype a radial spectrum display. Inspect the upstream examples and confirm the installed version first. Smooth the attack separately from release. Start with a minimal local fixture. Schedule using the audio clock. Give me a run command and capture the result. For acceptance, feed a single sine tone and document what happened.",
+        "review": "Review the current prototype of a radial spectrum display. Reproduce this edge case — feed a single sine tone. Save the smallest failing input. Check mono and silent input. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "chrome-music-lab · a melody grid",
+        "url": "https://github.com/googlecreativelab/chrome-music-lab",
+        "build": "Use chrome-music-lab to prototype a melody grid. Inspect the upstream examples and confirm the installed version first. Smooth the attack separately from release. Start with a minimal local fixture. Schedule using the audio clock. Give me a run command and capture the result. For acceptance, repeat a four-bar phrase and document what happened.",
+        "review": "Review the current prototype of a melody grid. Reproduce this edge case — repeat a four-bar phrase. Save the smallest failing input. Check mono and silent input. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "wavesurfer.js · a waveform loop editor",
+        "url": "https://github.com/wavesurfer-js/wavesurfer.js",
+        "build": "Use wavesurfer.js to prototype a waveform loop editor. Inspect the upstream examples and confirm the installed version first. Smooth the attack separately from release. Start with a minimal local fixture. Schedule using the audio clock. Give me a run command and capture the result. For acceptance, drag the end before the start and document what happened.",
+        "review": "Review the current prototype of a waveform loop editor. Reproduce this edge case — drag the end before the start. Save the smallest failing input. Check mono and silent input. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "howler.js · a spatial campfire",
+        "url": "https://github.com/goldfire/howler.js",
+        "build": "Use howler.js to prototype a spatial campfire. Inspect the upstream examples and confirm the installed version first. Smooth the attack separately from release. Start with a minimal local fixture. Schedule using the audio clock. Give me a run command and capture the result. For acceptance, circle the source in headphones and document what happened.",
+        "review": "Review the current prototype of a spatial campfire. Reproduce this edge case — circle the source in headphones. Save the smallest failing input. Check mono and silent input. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "librosa · a beat marker exporter",
+        "url": "https://github.com/librosa/librosa",
+        "build": "Use librosa to prototype a beat marker exporter. Inspect the upstream examples and confirm the installed version first. Smooth the attack separately from release. Start with a minimal local fixture. Schedule using the audio clock. Give me a run command and capture the result. For acceptance, compare with a metronome and document what happened.",
+        "review": "Review the current prototype of a beat marker exporter. Reproduce this edge case — compare with a metronome. Save the smallest failing input. Check mono and silent input. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      }
+    ],
+    "data-visualization": [
+      {
+        "title": "d3 · a linked scatterplot",
+        "url": "https://github.com/d3/d3",
+        "build": "Use d3 to prototype a linked scatterplot. Inspect the upstream examples and confirm the installed version first. Keep scales fixed across comparisons. Start with a minimal local fixture. Write the unit beside each axis. Give me a run command and capture the result. For acceptance, brush a single point and document what happened.",
+        "review": "Review the current prototype of a linked scatterplot. Reproduce this edge case — brush a single point. Save the smallest failing input. Test outliers and missing values. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "deck.gl · a night flight map",
+        "url": "https://github.com/visgl/deck.gl",
+        "build": "Use deck.gl to prototype a night flight map. Inspect the upstream examples and confirm the installed version first. Keep scales fixed across comparisons. Start with a minimal local fixture. Write the unit beside each axis. Give me a run command and capture the result. For acceptance, cross the date line and document what happened.",
+        "review": "Review the current prototype of a night flight map. Reproduce this edge case — cross the date line. Save the smallest failing input. Test outliers and missing values. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "maplibre-gl-js · a cycling route explorer",
+        "url": "https://github.com/maplibre/maplibre-gl-js",
+        "build": "Use maplibre-gl-js to prototype a cycling route explorer. Inspect the upstream examples and confirm the installed version first. Keep scales fixed across comparisons. Start with a minimal local fixture. Write the unit beside each axis. Give me a run command and capture the result. For acceptance, switch map style mid-route and document what happened.",
+        "review": "Review the current prototype of a cycling route explorer. Reproduce this edge case — switch map style mid-route. Save the smallest failing input. Test outliers and missing values. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "echarts · a live sensor chart",
+        "url": "https://github.com/apache/echarts",
+        "build": "Use echarts to prototype a live sensor chart. Inspect the upstream examples and confirm the installed version first. Keep scales fixed across comparisons. Start with a minimal local fixture. Write the unit beside each axis. Give me a run command and capture the result. For acceptance, simulate a lost connection and document what happened.",
+        "review": "Review the current prototype of a live sensor chart. Reproduce this edge case — simulate a lost connection. Save the smallest failing input. Test outliers and missing values. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "vega-lite · a small multiples dashboard",
+        "url": "https://github.com/vega/vega-lite",
+        "build": "Use vega-lite to prototype a small multiples dashboard. Inspect the upstream examples and confirm the installed version first. Keep scales fixed across comparisons. Start with a minimal local fixture. Write the unit beside each axis. Give me a run command and capture the result. For acceptance, filter to an empty group and document what happened.",
+        "review": "Review the current prototype of a small multiples dashboard. Reproduce this edge case — filter to an empty group. Save the smallest failing input. Test outliers and missing values. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "3d-force-graph · a network of collaborators",
+        "url": "https://github.com/vasturiano/3d-force-graph",
+        "build": "Use 3d-force-graph to prototype a network of collaborators. Inspect the upstream examples and confirm the installed version first. Keep scales fixed across comparisons. Start with a minimal local fixture. Write the unit beside each axis. Give me a run command and capture the result. For acceptance, isolate a disconnected node and document what happened.",
+        "review": "Review the current prototype of a network of collaborators. Reproduce this edge case — isolate a disconnected node. Save the smallest failing input. Test outliers and missing values. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      }
+    ],
+    "agents": [
+      {
+        "title": "openai-agents-python · a research handoff",
+        "url": "https://github.com/openai/openai-agents-python",
+        "build": "Use openai-agents-python to prototype a research handoff. Inspect the upstream examples and confirm the installed version first. Store evidence beside each claim. Start with a minimal local fixture. Specify read and write boundaries. Give me a run command and capture the result. For acceptance, supply two conflicting sources and document what happened.",
+        "review": "Review the current prototype of a research handoff. Reproduce this edge case — supply two conflicting sources. Save the smallest failing input. Replay a failed tool call offline. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "codex · a local code review flow",
+        "url": "https://github.com/openai/codex",
+        "build": "Use codex to prototype a local code review flow. Inspect the upstream examples and confirm the installed version first. Store evidence beside each claim. Start with a minimal local fixture. Specify read and write boundaries. Give me a run command and capture the result. For acceptance, review an intentional failing test and document what happened.",
+        "review": "Review the current prototype of a local code review flow. Reproduce this edge case — review an intentional failing test. Save the smallest failing input. Replay a failed tool call offline. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "playwright · a browser QA recorder",
+        "url": "https://github.com/microsoft/playwright",
+        "build": "Use playwright to prototype a browser QA recorder. Inspect the upstream examples and confirm the installed version first. Store evidence beside each claim. Start with a minimal local fixture. Specify read and write boundaries. Give me a run command and capture the result. For acceptance, trigger a missing image and document what happened.",
+        "review": "Review the current prototype of a browser QA recorder. Reproduce this edge case — trigger a missing image. Save the smallest failing input. Replay a failed tool call offline. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "langgraph · a resumable editorial checklist",
+        "url": "https://github.com/langchain-ai/langgraph",
+        "build": "Use langgraph to prototype a resumable editorial checklist. Inspect the upstream examples and confirm the installed version first. Store evidence beside each claim. Start with a minimal local fixture. Specify read and write boundaries. Give me a run command and capture the result. For acceptance, interrupt after approval and document what happened.",
+        "review": "Review the current prototype of a resumable editorial checklist. Reproduce this edge case — interrupt after approval. Save the smallest failing input. Replay a failed tool call offline. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "autogen · a two-reviewer debate",
+        "url": "https://github.com/microsoft/autogen",
+        "build": "Use autogen to prototype a two-reviewer debate. Inspect the upstream examples and confirm the installed version first. Store evidence beside each claim. Start with a minimal local fixture. Specify read and write boundaries. Give me a run command and capture the result. For acceptance, force disagreement on a fixture and document what happened.",
+        "review": "Review the current prototype of a two-reviewer debate. Reproduce this edge case — force disagreement on a fixture. Save the smallest failing input. Replay a failed tool call offline. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "browser-use · a local catalog navigator",
+        "url": "https://github.com/browser-use/browser-use",
+        "build": "Use browser-use to prototype a local catalog navigator. Inspect the upstream examples and confirm the installed version first. Store evidence beside each claim. Start with a minimal local fixture. Specify read and write boundaries. Give me a run command and capture the result. For acceptance, rename a filter button and document what happened.",
+        "review": "Review the current prototype of a local catalog navigator. Reproduce this edge case — rename a filter button. Save the smallest failing input. Replay a failed tool call offline. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      }
+    ],
+    "developer-tools": [
+      {
+        "title": "tauri · a desktop image organizer",
+        "url": "https://github.com/tauri-apps/tauri",
+        "build": "Use tauri to prototype a desktop image organizer. Inspect the upstream examples and confirm the installed version first. Add a preview mode before writes. Start with a minimal local fixture. Define stdin and stdout contracts. Give me a run command and capture the result. For acceptance, open a read-only folder and document what happened.",
+        "review": "Review the current prototype of a desktop image organizer. Reproduce this edge case — open a read-only folder. Save the smallest failing input. Check empty input and bad paths. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "electron · a local notes window",
+        "url": "https://github.com/electron/electron",
+        "build": "Use electron to prototype a local notes window. Inspect the upstream examples and confirm the installed version first. Add a preview mode before writes. Start with a minimal local fixture. Define stdin and stdout contracts. Give me a run command and capture the result. For acceptance, restart after an unsaved edit and document what happened.",
+        "review": "Review the current prototype of a local notes window. Reproduce this edge case — restart after an unsaved edit. Save the smallest failing input. Check empty input and bad paths. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "bubbletea · a terminal job monitor",
+        "url": "https://github.com/charmbracelet/bubbletea",
+        "build": "Use bubbletea to prototype a terminal job monitor. Inspect the upstream examples and confirm the installed version first. Add a preview mode before writes. Start with a minimal local fixture. Define stdin and stdout contracts. Give me a run command and capture the result. For acceptance, resize to 40 columns and document what happened.",
+        "review": "Review the current prototype of a terminal job monitor. Reproduce this edge case — resize to 40 columns. Save the smallest failing input. Check empty input and bad paths. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "textual · a keyboard log inspector",
+        "url": "https://github.com/Textualize/textual",
+        "build": "Use textual to prototype a keyboard log inspector. Inspect the upstream examples and confirm the installed version first. Add a preview mode before writes. Start with a minimal local fixture. Define stdin and stdout contracts. Give me a run command and capture the result. For acceptance, stream 1000 lines and document what happened.",
+        "review": "Review the current prototype of a keyboard log inspector. Reproduce this edge case — stream 1000 lines. Save the smallest failing input. Check empty input and bad paths. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "monaco-editor · a live code playground",
+        "url": "https://github.com/microsoft/monaco-editor",
+        "build": "Use monaco-editor to prototype a live code playground. Inspect the upstream examples and confirm the installed version first. Add a preview mode before writes. Start with a minimal local fixture. Define stdin and stdout contracts. Give me a run command and capture the result. For acceptance, highlight an invalid expression and document what happened.",
+        "review": "Review the current prototype of a live code playground. Reproduce this edge case — highlight an invalid expression. Save the smallest failing input. Check empty input and bad paths. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "vite · a plugin for preview thumbnails",
+        "url": "https://github.com/vitejs/vite",
+        "build": "Use vite to prototype a plugin for preview thumbnails. Inspect the upstream examples and confirm the installed version first. Add a preview mode before writes. Start with a minimal local fixture. Define stdin and stdout contracts. Give me a run command and capture the result. For acceptance, invalidate one changed asset and document what happened.",
+        "review": "Review the current prototype of a plugin for preview thumbnails. Reproduce this edge case — invalidate one changed asset. Save the smallest failing input. Check empty input and bad paths. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      }
+    ],
+    "experimental": [
+      {
+        "title": "ml5-library · a pose-controlled particle field",
+        "url": "https://github.com/ml5js/ml5-library",
+        "build": "Use ml5-library to prototype a pose-controlled particle field. Inspect the upstream examples and confirm the installed version first. Record a ten-second repeatable loop. Start with a minimal local fixture. Isolate one input and one response. Give me a run command and capture the result. For acceptance, leave the camera view and document what happened.",
+        "review": "Review the current prototype of a pose-controlled particle field. Reproduce this edge case — leave the camera view. Save the smallest failing input. Test extreme input values. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "hydra · a feedback video synth",
+        "url": "https://github.com/ojack/hydra",
+        "build": "Use hydra to prototype a feedback video synth. Inspect the upstream examples and confirm the installed version first. Record a ten-second repeatable loop. Start with a minimal local fixture. Isolate one input and one response. Give me a run command and capture the result. For acceptance, reset runaway brightness and document what happened.",
+        "review": "Review the current prototype of a feedback video synth. Reproduce this edge case — reset runaway brightness. Save the smallest failing input. Test extreme input values. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "paper.js · a magnetic drawing brush",
+        "url": "https://github.com/paperjs/paper.js",
+        "build": "Use paper.js to prototype a magnetic drawing brush. Inspect the upstream examples and confirm the installed version first. Record a ten-second repeatable loop. Start with a minimal local fixture. Isolate one input and one response. Give me a run command and capture the result. For acceptance, reverse direction abruptly and document what happened.",
+        "review": "Review the current prototype of a magnetic drawing brush. Reproduce this edge case — reverse direction abruptly. Save the smallest failing input. Test extreme input values. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "openFrameworks · a projection-mapped cube",
+        "url": "https://github.com/openframeworks/openFrameworks",
+        "build": "Use openFrameworks to prototype a projection-mapped cube. Inspect the upstream examples and confirm the installed version first. Record a ten-second repeatable loop. Start with a minimal local fixture. Isolate one input and one response. Give me a run command and capture the result. For acceptance, align all four corners and document what happened.",
+        "review": "Review the current prototype of a projection-mapped cube. Reproduce this edge case — align all four corners. Save the smallest failing input. Test extreme input values. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "cables · a visual patch for light trails",
+        "url": "https://github.com/cables-gl/cables",
+        "build": "Use cables to prototype a visual patch for light trails. Inspect the upstream examples and confirm the installed version first. Record a ten-second repeatable loop. Start with a minimal local fixture. Isolate one input and one response. Give me a run command and capture the result. For acceptance, disconnect the clock and document what happened.",
+        "review": "Review the current prototype of a visual patch for light trails. Reproduce this edge case — disconnect the clock. Save the smallest failing input. Test extreme input values. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "zdog · a pseudo-3D desk toy",
+        "url": "https://github.com/metafizzy/zdog",
+        "build": "Use zdog to prototype a pseudo-3D desk toy. Inspect the upstream examples and confirm the installed version first. Record a ten-second repeatable loop. Start with a minimal local fixture. Isolate one input and one response. Give me a run command and capture the result. For acceptance, rotate through 360 degrees and document what happened.",
+        "review": "Review the current prototype of a pseudo-3D desk toy. Reproduce this edge case — rotate through 360 degrees. Save the smallest failing input. Test extreme input values. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      }
+    ],
+    "content-creation": [
+      {
+        "title": "satori · a dynamic social card",
+        "url": "https://github.com/vercel/satori",
+        "build": "Use satori to prototype a dynamic social card. Inspect the upstream examples and confirm the installed version first. Export a clean poster frame. Start with a minimal local fixture. Set the safe area before layout. Give me a run command and capture the result. For acceptance, insert a two-line title and document what happened.",
+        "review": "Review the current prototype of a dynamic social card. Reproduce this edge case — insert a two-line title. Save the smallest failing input. Preview at phone width. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "slidev · a technical carousel",
+        "url": "https://github.com/slidevjs/slidev",
+        "build": "Use slidev to prototype a technical carousel. Inspect the upstream examples and confirm the installed version first. Export a clean poster frame. Start with a minimal local fixture. Set the safe area before layout. Give me a run command and capture the result. For acceptance, export a code-heavy slide and document what happened.",
+        "review": "Review the current prototype of a technical carousel. Reproduce this edge case — export a code-heavy slide. Save the smallest failing input. Preview at phone width. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "marp · a Markdown launch deck",
+        "url": "https://github.com/marp-team/marp",
+        "build": "Use marp to prototype a Markdown launch deck. Inspect the upstream examples and confirm the installed version first. Export a clean poster frame. Start with a minimal local fixture. Set the safe area before layout. Give me a run command and capture the result. For acceptance, check a long URL and document what happened.",
+        "review": "Review the current prototype of a Markdown launch deck. Reproduce this edge case — check a long URL. Save the smallest failing input. Preview at phone width. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "fabric.js · a thumbnail editor",
+        "url": "https://github.com/fabricjs/fabric.js",
+        "build": "Use fabric.js to prototype a thumbnail editor. Inspect the upstream examples and confirm the installed version first. Export a clean poster frame. Start with a minimal local fixture. Set the safe area before layout. Give me a run command and capture the result. For acceptance, undo a grouped transform and document what happened.",
+        "review": "Review the current prototype of a thumbnail editor. Reproduce this edge case — undo a grouped transform. Save the smallest failing input. Preview at phone width. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "konva · a layered poster maker",
+        "url": "https://github.com/konvajs/konva",
+        "build": "Use konva to prototype a layered poster maker. Inspect the upstream examples and confirm the installed version first. Export a clean poster frame. Start with a minimal local fixture. Set the safe area before layout. Give me a run command and capture the result. For acceptance, reorder overlapping layers and document what happened.",
+        "review": "Review the current prototype of a layered poster maker. Reproduce this edge case — reorder overlapping layers. Save the smallest failing input. Preview at phone width. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      },
+      {
+        "title": "carbon · a code snippet card",
+        "url": "https://github.com/carbon-app/carbon",
+        "build": "Use carbon to prototype a code snippet card. Inspect the upstream examples and confirm the installed version first. Export a clean poster frame. Start with a minimal local fixture. Set the safe area before layout. Give me a run command and capture the result. For acceptance, wrap an extremely long line and document what happened.",
+        "review": "Review the current prototype of a code snippet card. Reproduce this edge case — wrap an extremely long line. Save the smallest failing input. Preview at phone width. If a defect is visible, change one variable at a time and compare the same input before and after. Return evidence and any unresolved limitation."
+      }
+    ]
+  },
+  "workflows": {
+    "games": "1. Start with a platformer with coyote time using godotengine/godot-demo-projects.\n2. Tune acceleration before adding particles. Log inputs and replay a fixed seed.\n3. For the review, jump just after leaving a ledge. Test restart after death.\n4. Save the baseline and revision together with the seed or source clip.",
+    "3d-worlds": "1. Start with a night market flythrough using BabylonJS/Babylon.js.\n2. Lock the lens before dressing the set. Block out silhouettes in three depth planes.\n3. For the review, pass under the lowest awning. Check the near plane at both ends.\n4. Save the baseline and revision together with the seed or source clip.",
+    "shaders": "1. Start with a rippled glass lens using patriciogonzalezvivo/lygia.\n2. Disable each lighting term in isolation. Expose time and scale as uniforms.\n3. For the review, move a checkerboard behind it. Compare at half and full resolution.\n4. Save the baseline and revision together with the seed or source clip.",
+    "motion-design": "1. Start with a staggered editorial headline using greensock/GSAP.\n2. Use one frame clock for all layers. Mark anticipation and settle frames.\n3. For the review, reverse halfway through the reveal. Scrub backward through every cut.\n4. Save the baseline and revision together with the seed or source clip.",
+    "video-editing": "1. Start with a vertical highlight export using FFmpeg/FFmpeg.\n2. Use frame indices for edit decisions. Probe frame rate and sample rate.\n3. For the review, check the first and last audio transients. Inspect audio sync at the last cut.\n4. Save the baseline and revision together with the seed or source clip.",
+    "ai-filmmaking": "1. Start with a greybox alley dolly shot using blender/blender.\n2. Give each shot one camera verb. Track screen direction across shots.\n3. For the review, inspect parallax at three distances. Check wardrobe against the first frame.\n4. Save the baseline and revision together with the seed or source clip.",
+    "creative-websites": "1. Start with a scroll-driven gallery using darkroomengineering/lenis.\n2. Reserve image space before loading. Sketch one focal point per viewport.\n3. For the review, jump directly to the last anchor. Test keyboard navigation and reduced motion.\n4. Save the baseline and revision together with the seed or source clip.",
+    "ui-design": "1. Start with a command palette using shadcn-ui/ui.\n2. Keep hit areas larger than icons. Map focus and disabled states.\n3. For the review, restore focus on Escape. Stress long names at 200% zoom.\n4. Save the baseline and revision together with the seed or source clip.",
+    "simulations": "1. Start with a falling domino chain using liabru/matter-js.\n2. Cap catch-up steps after a stall. Separate integration from rendering.\n3. For the review, restart from the same seed. Compare 30 and 120 fps runs.\n4. Save the baseline and revision together with the seed or source clip.",
+    "computer-vision": "1. Start with a tracked tabletop plane using opencv/opencv.\n2. Show gaps during occlusion. Record crop and pixel coordinates.\n3. For the review, cover one corner. Overlay predictions on withheld frames.\n4. Save the baseline and revision together with the seed or source clip.",
+    "audio": "1. Start with a sixteen-step drum machine using Tonejs/Tone.js.\n2. Smooth the attack separately from release. Schedule using the audio clock.\n3. For the review, change tempo during playback. Check mono and silent input.\n4. Save the baseline and revision together with the seed or source clip.",
+    "data-visualization": "1. Start with a linked scatterplot using d3/d3.\n2. Keep scales fixed across comparisons. Write the unit beside each axis.\n3. For the review, brush a single point. Test outliers and missing values.\n4. Save the baseline and revision together with the seed or source clip.",
+    "agents": "1. Start with a research handoff using openai/openai-agents-python.\n2. Store evidence beside each claim. Specify read and write boundaries.\n3. For the review, supply two conflicting sources. Replay a failed tool call offline.\n4. Save the baseline and revision together with the seed or source clip.",
+    "developer-tools": "1. Start with a desktop image organizer using tauri-apps/tauri.\n2. Add a preview mode before writes. Define stdin and stdout contracts.\n3. For the review, open a read-only folder. Check empty input and bad paths.\n4. Save the baseline and revision together with the seed or source clip.",
+    "experimental": "1. Start with a pose-controlled particle field using ml5js/ml5-library.\n2. Record a ten-second repeatable loop. Isolate one input and one response.\n3. For the review, leave the camera view. Test extreme input values.\n4. Save the baseline and revision together with the seed or source clip.",
+    "content-creation": "1. Start with a dynamic social card using vercel/satori.\n2. Export a clean poster frame. Set the safe area before layout.\n3. For the review, insert a two-line title. Preview at phone width.\n4. Save the baseline and revision together with the seed or source clip.",
+    "Reference to flythrough": "contact-sheet → camera-path → light-study → frame-diff",
+    "Trailer to vertical short": "beat-cuts → audio-sync → subtitle-layout → poster-crop",
+    "Game to launch reel": "level-seed → physics-replay → loop-seam → release-check",
+    "Interactive portfolio": "type-scale → scroll-story → focus-audit → release-check"
+  },
+  "servers": [
+    [
+      "https://github.com/microsoft/playwright-mcp",
+      "browser QA"
+    ],
+    [
+      "https://github.com/github/github-mcp-server",
+      "issue lookup"
+    ],
+    [
+      "https://github.com/upstash/context7",
+      "library docs"
+    ],
+    [
+      "https://github.com/ahujasid/mcp-for-blender",
+      "scene scripting"
+    ],
+    [
+      "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "performance traces"
+    ],
+    [
+      "https://github.com/getsentry/toolkit",
+      "error triage"
+    ],
+    [
+      "https://github.com/awslabs/mcp",
+      "AWS collection"
+    ],
+    [
+      "https://github.com/cloudflare/mcp-server-cloudflare",
+      "edge deployment"
+    ],
+    [
+      "https://github.com/supabase/mcp",
+      "database metadata"
+    ],
+    [
+      "https://github.com/mongodb-js/mongodb-mcp-server",
+      "document queries"
+    ],
+    [
+      "https://github.com/redis/mcp-redis",
+      "cache inspection"
+    ],
+    [
+      "https://github.com/elastic/mcp-server-elasticsearch",
+      "log search"
+    ],
+    [
+      "https://github.com/Grafana/mcp-grafana",
+      "observability"
+    ],
+    [
+      "https://github.com/executeautomation/mcp-playwright",
+      "browser tests"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+      "local paths"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+      "history"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+      "web retrieval"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/servers/tree/main/src/time",
+      "time zones"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+      "knowledge graph"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+      "structured planning"
+    ],
+    [
+      "https://github.com/modelcontextprotocol/servers/tree/main/src/everything",
+      "protocol testing"
+    ]
+  ],
+  "references": [
+    [
+      "Coastline GT",
+      "https://x.com/cfenghub/status/2131548839593324577"
+    ],
+    [
+      "Dragon flight",
+      "https://x.com/Buildwahab/status/2131504327927955821"
+    ],
+    [
+      "Sunbreak Skate",
+      "https://x.com/meow2149/status/2131490628240625900"
+    ],
+    [
+      "Mochi Matsuri",
+      "https://x.com/_nilni/status/2131558789879136442"
+    ],
+    [
+      "Pixel film · 624 frames",
+      "https://x.com/golovko_art/status/2131615128097309179"
+    ],
+    [
+      "Glass piano · Blender",
+      "https://x.com/MrTacticalX/status/2131573789582631280"
+    ],
+    [
+      "Chongqing in a twistable cube",
+      "https://x.com/mylifcc/status/2131479165413245259"
+    ],
+    [
+      "Inside an immune cell",
+      "https://x.com/UniverseIce/status/2131562578136662109"
+    ]
+  ]
+}

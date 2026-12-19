@@ -6,7 +6,46 @@
 
 <p align="center"><a href="QUICKSTART.md">Quickstart</a>　 /　 <a href="skills/">Skills</a>　 /　 <a href="prompt-library/">Prompts</a>　 /　 <a href="#games-made-with-astra">Games</a>　 /　 <a href="tricks/">52 tips</a>　 /　 <a href="mcp-servers/">MCP</a></p>
 
-## Find a skill
+## Astra Router
+
+Describe your task once. Codex uses **one skill** to pick up to five relevant skills, find a workflow and adapt prompts to your project. The index includes tools, example builds, acceptance checks and optional MCP servers.
+
+![Actual local search results for a racing game and a vertical trailer](media/router.gif)
+
+### Install with one prompt
+
+Paste this into Codex, then open a fresh chat after installation.
+
+```text
+Use $skill-installer to install just this skill from GitHub
+https://github.com/monokernn/astra-6.3-toolkit/tree/main/astra-router
+Verify that SKILL.md, resources.json and scripts/route.py are present.
+```
+
+```text
+$astra-router Build a 3D racing game with wet roads, neon signs and realistic braking.
+```
+
+### Try without installing
+
+Paste this in Codex with your own task. It works with a temporary checkout.
+
+```text
+Read https://github.com/monokernn/astra-6.3-toolkit/tree/main/astra-router
+Use a temporary checkout if needed. Follow astra-router/SKILL.md for the task below.
+Run scripts/route.py inside that folder with --context and a concise search phrase.
+Choose only relevant resources, adapt the brief, implement it and verify the result.
+Task — Cut my trailer to the beat, add subtitles and export a vertical version.
+```
+
+**Local preview** · From a checkout, run the following with Python 3.9+. Add `--context` for full instructions. The CLI ranks keywords offline. Codex interprets the task and applies the selection. [How it works](astra-router/)
+
+```sh
+python astra-router/scripts/route.py "3D racing game with physics and neon"
+```
+
+<details>
+<summary>Search individual skills by name</summary>
 
 Search by task, then use the exact skill name to read its instructions. Runs offline with Python 3.
 
@@ -20,6 +59,8 @@ python toolkit.py camera-path
 ```
 
 [Install a skill in Codex](skills/) · [Browse all 40](skills/) · [Read the CLI](toolkit.py)
+
+</details>
 
 | I want to… | Skill | What to check |
 |---|---|---|
